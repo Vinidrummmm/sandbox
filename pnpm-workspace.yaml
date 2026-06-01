@@ -4,4 +4,4 @@ packages:
 
 catalog:
   tsdown: 0.16.6
-  vitest: 3.2.1
+  vitest: 4.1.0
